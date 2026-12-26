@@ -1,0 +1,12 @@
+fig, axes = plt.subplots(1, 4, figsize=(16,3.4), sharey=True)
+for ax, (x1,x2) in zip(axes, [(0,0),(1,0),(0,1),(1,1)]):
+    t, vd1, vd2, vs, spikes, is_spiking = simulate_structural(x1, x2)
+    ax.plot(t, vd1, color='#6baed6', label='branch 1 ($V_{d1}$)')
+    ax.plot(t, vd2, color='#3182bd', ls='--', label='branch 2 ($V_{d2}$)')
+    ax.plot(t, vs, color='#fd8d3c', label='soma ($V_s$)')
+    ax.axhline(-50, color='k', ls='--', lw=0.8)
+    ax.set_title(f"x1={x1}, x2={x2}\nspikes={len(spikes)}")
+    ax.set_xlabel('time (ms)')
+axes[0].set_ylabel('V (mV)')
+axes[0].legend(fontsize=7)
+plt.tight_layout(); plt.savefig('structural_traces.png', dpi=130); plt.show()

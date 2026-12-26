@@ -1,0 +1,116 @@
+ID,Type,File,Description
+Supplementary Fig. S1 and Table S1,SI item,E4_sobol_indices.csv; E4_sobol_ranges.csv; SuppFig_S1.png (fig_E4_sobol.png),Global sensitivity (Sobol indices)
+Supplementary Fig. S2 and Table S2,SI item,E7_noisy_input.csv; SuppFig_S2.png (fig_E7_noisy_input.png),Robustness to noisy input
+Supplementary Fig. S3 and Table S3,SI item,parameter_heterogeneity_mc.csv; SuppFig_S3.png (fig_parameter_heterogeneity.png),Parameter heterogeneity
+"Supplementary Figs. S4, S5 and Table S4",SI item,E3_gate_window_vs_simulation.csv; E3_analytic_vs_simulation.csv; SuppFig_S4.png (fig_E3_gate_window.png); SuppFig_S5.png (fig_E3_analytic_boundaries.png),Gate window and steady-state criterion compared with simulation
+Supplementary Fig. S6 and Table S5,SI item,E5_equal_conditions_summary.csv; SuppFig_S6.png (fig_E5_equal_conditions.png),Full equal-conditions comparison of the learning rules
+Supplementary Table S6,SI item,X1_multibranch.csv; none,Multi-branch scaling
+Supplementary Table S7,SI item,E2_interneuron_variant.csv; none,Interneuron-driven shunt
+Supplementary Tables S8 and S9,SI item,X5_hh_checks.csv; X5_hh_random_search.csv; none,Hodgkin–Huxley-type soma (default parameters; random draws)
+Supplementary Table S10,SI item,X4_hebbian_summary.csv; none,Target-free learning rules
+Supplementary Table S11,SI item,X3_error_gated_btsp_summary.csv; none,Error-gated one-shot rule
+SD001,Data file (results/),E1_cap_search_per_neuron.csv,"Result table, 413 rows x 15 columns"
+SD002,Data file (results/),E1_cap_summary.csv,"Result table, 11 rows x 6 columns"
+SD003,Data file (results/),E2_interneuron_variant.csv,"Result table, 3 rows x 8 columns"
+SD004,Data file (results/),E3_analytic_vs_simulation.csv,"Result table, 1 rows x 6 columns"
+SD005,Data file (results/),E3_gate_window_vs_simulation.csv,"Result table, 1 rows x 5 columns"
+SD006,Data file (results/),E4_sobol_indices.csv,"Result table, 16 rows x 8 columns"
+SD007,Data file (results/),E4_sobol_ranges.csv,"Result table, 8 rows x 3 columns"
+SD008,Data file (results/),E5_equal_conditions_runs.csv,"Result table, 360 rows x 13 columns"
+SD009,Data file (results/),E5_equal_conditions_summary.csv,"Result table, 12 rows x 12 columns"
+SD010,Data file (results/),E6_grid_mismatches.csv,"Result table, 1 rows x 2 columns"
+SD011,Data file (results/),E6_independent_solver_checks.csv,"Result table, 12 rows x 7 columns"
+SD012,Data file (results/),E7_noisy_input.csv,"Result table, 48 rows x 13 columns"
+SD013,Data file (results/),X1_multibranch.csv,"Result table, 6 rows x 8 columns"
+SD014,Data file (results/),X2_allen_stratified.csv,"Result table, 1 rows x 1 columns"
+SD015,Data file (results/),X2_correlations_with_required_g_exc.csv,"Result table, 4 rows x 4 columns"
+SD016,Data file (results/),X3_error_gated_btsp_runs.csv,"Result table, 640 rows x 9 columns"
+SD017,Data file (results/),X3_error_gated_btsp_summary.csv,"Result table, 16 rows x 9 columns"
+SD018,Data file (results/),X4_hebbian_runs.csv,"Result table, 480 rows x 12 columns"
+SD019,Data file (results/),X4_hebbian_summary.csv,"Result table, 16 rows x 10 columns"
+SD020,Data file (results/),X5_hh_checks.csv,"Result table, 3 rows x 4 columns"
+SD021,Data file (results/),X5_hh_random_search.csv,"Result table, 300 rows x 9 columns"
+SD022,Data file (results/),ablation_default_params.csv,"Result table, 6 rows x 4 columns"
+SD023,Data file (results/),allen_audit.csv,"Result table, 1 rows x 8 columns"
+SD024,Data file (results/),allen_median_diagnosis.csv,"Result table, 5 rows x 13 columns"
+SD025,Data file (results/),allen_parameter_summary.csv,"Result table, 3 rows x 15 columns"
+SD026,Data file (results/),architecture_control_results.csv,"Result table, 6 rows x 8 columns"
+SD027,Data file (results/),branch_asymmetry.csv,"Result table, 12 rows x 3 columns"
+SD028,Data file (results/),capture_volume_part1.csv,"Result table, 9 rows x 7 columns"
+SD029,Data file (results/),capture_volume_part2_A_original.csv,"Result table, 2 rows x 7 columns"
+SD030,Data file (results/),capture_volume_part2_B_moderate.csv,"Result table, 2 rows x 7 columns"
+SD031,Data file (results/),capture_volume_part2_C_wide.csv,"Result table, 2 rows x 7 columns"
+SD032,Data file (results/),capture_volume_results.csv,"Result table, 15 rows x 7 columns"
+SD033,Data file (results/),capture_volume_tests.csv,"Result table, 6 rows x 7 columns"
+SD034,Data file (results/),coincidence_window.csv,"Result table, 45 rows x 4 columns"
+SD035,Data file (results/),core_xor_truth_table.csv,"Result table, 4 rows x 13 columns"
+SD036,Data file (results/),corrected_model_results.csv,"Result table, 826 rows x 9 columns"
+SD037,Data file (results/),dt_convergence.csv,"Result table, 5 rows x 6 columns"
+SD038,Data file (results/),gate_window_g_exc_range_real_EL.csv,"Result table, 2 rows x 3 columns"
+SD039,Data file (results/),input_onset_jitter_equal_conditions.csv,"Result table, 21 rows x 6 columns"
+SD040,Data file (results/),jitter_margin_dependence.csv,"Result table, 18 rows x 4 columns"
+SD041,Data file (results/),jitter_results.csv,"Result table, 13 rows x 9 columns"
+SD042,Data file (results/),learning_btsp_margin_targets.csv,"Result table, 7 rows x 4 columns"
+SD043,Data file (results/),learning_btsp_sigma0.csv,"Result table, 1000 rows x 7 columns"
+SD044,Data file (results/),learning_btsp_target_ablation.csv,"Result table, 3 rows x 4 columns"
+SD045,Data file (results/),learning_gradual_default_seeds.csv,"Result table, 100 rows x 12 columns"
+SD046,Data file (results/),learning_gradual_sensitivity.csv,"Result table, 220 rows x 12 columns"
+SD047,Data file (results/),learning_gradual_sensitivity_summary.csv,"Result table, 11 rows x 8 columns"
+SD048,Data file (results/),learning_gradual_target_ablation.csv,"Result table, 80 rows x 12 columns"
+SD049,Data file (results/),learning_hebbian_controls.csv,"Result table, 110 rows x 6 columns"
+SD050,Data file (results/),learning_true_hebbian_results.csv,"Result table, 60 rows x 6 columns"
+SD051,Data file (results/),learning_true_hebbian_summary.csv,"Result table, 2 rows x 2 columns"
+SD052,Data file (results/),learning_true_hebbian_wide_control.csv,"Result table, 60 rows x 5 columns"
+SD053,Data file (results/),one_at_a_time_sensitivity.csv,"Result table, 108 rows x 4 columns"
+SD054,Data file (results/),one_at_a_time_tolerance.csv,"Result table, 9 rows x 3 columns"
+SD055,Data file (results/),parameter_heterogeneity_mc.csv,"Result table, 4 rows x 6 columns"
+SD056,Data file (results/),parameter_sweep_fine_results.csv,"Result table, 6161 rows x 4 columns"
+SD057,Data file (results/),parameter_sweep_results.csv,"Result table, 416 rows x 3 columns"
+SD058,Data file (results/),per_neuron_tuned_search.csv,"Result table, 413 rows x 16 columns"
+SD059,Data file (results/),phase_diagram_dt_dependence.csv,"Result table, 4 rows x 4 columns"
+SD060,Data file (results/),post_correction_architecture_controls.csv,"Result table, 5 rows x 7 columns"
+SD061,Data file (results/),post_correction_coincidence_window.csv,"Result table, 10 rows x 2 columns"
+SD062,Data file (results/),post_correction_gradual.csv,"Result table, 10 rows x 6 columns"
+SD063,Data file (results/),post_correction_heterogeneity.csv,"Result table, 4 rows x 5 columns"
+SD064,Data file (results/),post_correction_jitter.csv,"Result table, 6 rows x 5 columns"
+SD065,Data file (results/),post_correction_one_at_a_time.csv,"Result table, 80 rows x 4 columns"
+SD066,Data file (results/),post_correction_sweep.csv,"Result table, 416 rows x 3 columns"
+SD067,Data file (results/),post_correction_tolerance.csv,"Result table, 8 rows x 4 columns"
+SD068,Data file (results/),success_vs_update_fraction_k.csv,"Result table, 21 rows x 6 columns"
+SD069,Data file (results/),timing_kernel_mapping.csv,"Result table, 13 rows x 6 columns"
+SD070,Data file (results/),xor_fraction_vs_grid_bounds.csv,"Result table, 24 rows x 4 columns"
+SF001,Figure file (figures/; PDF twin where present),fig_E1_conductance_cap.png,Analysis-code figure
+SF002,Figure file (figures/; PDF twin where present),fig_E3_analytic_boundaries.png,Analysis-code figure
+SF003,Figure file (figures/; PDF twin where present),fig_E3_gate_window.png,Analysis-code figure
+SF004,Figure file (figures/; PDF twin where present),fig_E4_sobol.png,Analysis-code figure
+SF005,Figure file (figures/; PDF twin where present),fig_E5_equal_conditions.png,Analysis-code figure
+SF006,Figure file (figures/; PDF twin where present),fig_E7_noisy_input.png,Analysis-code figure
+SF007,Figure file (figures/; PDF twin where present),fig_allen_distributions.png,Analysis-code figure
+SF008,Figure file (figures/; PDF twin where present),fig_architecture_controls.png,Analysis-code figure
+SF009,Figure file (figures/; PDF twin where present),fig_btsp_kernel_and_k_mapping.png,Analysis-code figure
+SF010,Figure file (figures/; PDF twin where present),fig_capture_volume.png,Analysis-code figure
+SF011,Figure file (figures/; PDF twin where present),fig_core_xor_causal_sequence.png,Analysis-code figure
+SF012,Figure file (figures/; PDF twin where present),fig_jitter_btsp.png,Analysis-code figure
+SF013,Figure file (figures/; PDF twin where present),fig_millisecond_coincidence_jitter.png,Analysis-code figure
+SF014,Figure file (figures/; PDF twin where present),fig_parameter_heterogeneity.png,Analysis-code figure
+SF015,Figure file (figures/; PDF twin where present),fig_per_neuron_corrected_model.png,Analysis-code figure
+SF016,Figure file (figures/; PDF twin where present),fig_per_neuron_tuned_search.png,Analysis-code figure
+SF017,Figure file (figures/; PDF twin where present),fig_phase_diagram_fine_grid.png,Analysis-code figure
+SF018,Figure file (figures/; PDF twin where present),fig_phase_diagram_original_grid.png,Analysis-code figure
+SF019,Figure file (figures/; PDF twin where present),fig_phase_diagram_post_correction.png,Analysis-code figure
+MF,Manuscript figure image (manuscript_figures/),fig01.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig01_schematic.svg,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig01_schematic_300dpi.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig02.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig03.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig04.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig05.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig06.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig07.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig08.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig09.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig10.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig11.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig12.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig13.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)
+MF,Manuscript figure image (manuscript_figures/),fig14.png,Image embedded in Revised_Manuscript_v7_SI.docx (numbered by file name)

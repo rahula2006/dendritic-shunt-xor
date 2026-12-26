@@ -1,0 +1,3 @@
+box,rule,n,success,rate,cp_lo,cp_hi
+C_wide,gradual error-driven (orig bounds),50,50,1.0,0.9288782635358024,1.0
+C_wide,gradual error-driven (wide bounds),50,11,0.22,0.11526582603784859,0.3596118885657894

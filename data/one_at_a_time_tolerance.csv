@@ -1,0 +1,10 @@
+param,tolerated_lo_pct,tolerated_hi_pct
+g_exc,-5.0,20.0
+g_shunt_max,-20.0,20.0
+g_c,-10.0,20.0
+v_shunt_th,-10.0,20.0
+v_shunt_slope,-10.0,10.0
+E_L,-2.0,0.5
+V_th,-0.5,2.0
+tau_d,-20.0,20.0
+tau_s,-20.0,20.0

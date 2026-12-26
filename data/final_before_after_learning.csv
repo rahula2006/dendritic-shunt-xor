@@ -1,0 +1,4 @@
+rule,g_exc_before,g_shunt_before,g_exc_after,g_shunt_after,function_before,function_after
+gradual (error-driven),1.2372984272066005,2.630525717012543,1.6,50.0,OR,XOR
+one-shot BTSP-style,1.2322177980892408,1.0508761950209056,1.287302303337492,35.19999998435378,OR,XOR
+covariance-Hebbian (exploratory),1.5814115069156427,8.407009560167245,2.38881924024501,14.403104955008667,OR,XOR

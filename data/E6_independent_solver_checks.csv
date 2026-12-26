@@ -1,0 +1,13 @@
+case,x1,x2,n_fixed_step,n_ode,count_equal,mean_abs_spike_time_diff_ms
+default,0,0,0,0,1,
+default,1,0,6,6,1,0.14724072135091207
+default,0,1,6,6,1,0.14724072135091207
+default,1,1,0,0,1,
+BTSP target,0,0,0,0,1,
+BTSP target,1,0,6,6,1,0.15055750334633147
+BTSP target,0,1,6,6,1,0.15055750334633147
+BTSP target,1,1,0,0,1,
+Allen median corrected,0,0,0,0,1,
+Allen median corrected,1,0,35,35,1,1.3305857307247684
+Allen median corrected,0,1,35,35,1,1.3305857307247684
+Allen median corrected,1,1,0,0,1,

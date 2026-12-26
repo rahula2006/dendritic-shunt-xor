@@ -1,0 +1,4 @@
+test,dt,function,outputs
+default parameters,0.05,OR,"(0, 1, 1, 1)"
+default parameters,0.025,OR,"(0, 1, 1, 1)"
+first HH-XOR draw re-run at dt=0.025,0.025,XOR,"{'g_exc': 2.036797815555863, 'g_shunt_max': 32.850555051879326, 'g_c': 1.877525134526629, 'v_shunt_th': -9.948648409871332, 'v_shunt_slope': 4.792527829431428}"

@@ -1,0 +1,9 @@
+param,low,high
+g_exc,0.9,1.7
+g_shunt_max,28.0,52.0
+g_c,2.6,4.8
+v_shunt_th,-20.0,0.0
+v_shunt_slope,2.0,6.0
+E_L,-68.0,-62.0
+V_th,-53.0,-47.0
+tau,7.0,13.0

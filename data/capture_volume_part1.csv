@@ -1,0 +1,10 @@
+box,rule,n,success,rate,cp_lo,cp_hi
+A_original,no learning (prior XOR volume),1500,0,0.0,0.0,0.002456231484198528
+A_original,BTSP-style one-shot sigma=0.0,200,200,1.0,0.9817246596448638,1.0
+A_original,BTSP-style one-shot sigma=1.0,200,74,0.37,0.3029698242712371,0.4409464847847406
+B_moderate,no learning (prior XOR volume),1500,589,0.39266666666666666,0.3678508256055542,0.4179036692059255
+B_moderate,BTSP-style one-shot sigma=0.0,200,200,1.0,0.9817246596448638,1.0
+B_moderate,BTSP-style one-shot sigma=1.0,200,137,0.685,0.6157223022745729,0.7486946743454821
+C_wide,no learning (prior XOR volume),1500,525,0.35,0.32584260728636094,0.3747462152150038
+C_wide,BTSP-style one-shot sigma=0.0,200,200,1.0,0.9817246596448638,1.0
+C_wide,BTSP-style one-shot sigma=1.0,200,139,0.695,0.6261321954662298,0.7579805629764088

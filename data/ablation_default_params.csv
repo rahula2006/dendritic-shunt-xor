@@ -1,0 +1,7 @@
+arch,shunt_site,default_params_function,outputs
+structural,soma,XOR,"(0, 1, 1, 0)"
+noshunt,soma,OR,"(0, 1, 1, 1)"
+product,soma,XOR,"(0, 1, 1, 0)"
+structural,dendrite,AND,"(0, 0, 0, 1)"
+lumped,soma,other,"(0, 0, 0, 0)"
+lumped,dendrite,OR,"(0, 1, 1, 1)"

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this software record."
+title: "Dendritic XOR: two-branch neuron model with voltage-gated shunt recruitment"
+type: software
+authors:
+  - family-names: Haridas
+    given-names: Rahul
+    orcid: "https://orcid.org/0009-0003-4844-2246"
+    affiliation: "Sri Sathya Sai Institute of Higher Learning, Puttaparthi, Andhra Pradesh, India"
+repository-code: "https://github.com/rahula2006/dendritic-xor-structural-model"
+license: MIT
+version: "1.0.0"
+# Add these two lines after the first tagged release has been archived on Zenodo:
+# doi: "10.5281/zenodo.XXXXXXX"
+# date-released: "YYYY-MM-DD"

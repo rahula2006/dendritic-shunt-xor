@@ -1,0 +1,16 @@
+box,rule,n,success,rate,cp_lo,cp_hi
+A_original,no learning (prior XOR volume),1500,0,0.0,0.0,0.0024562314841985
+A_original,BTSP-style one-shot sigma=0.0,200,200,1.0,0.9817246596448638,1.0
+A_original,BTSP-style one-shot sigma=1.0,200,74,0.37,0.3029698242712371,0.4409464847847406
+B_moderate,no learning (prior XOR volume),1500,589,0.3926666666666666,0.3678508256055542,0.4179036692059255
+B_moderate,BTSP-style one-shot sigma=0.0,200,200,1.0,0.9817246596448638,1.0
+B_moderate,BTSP-style one-shot sigma=1.0,200,137,0.685,0.6157223022745729,0.7486946743454821
+C_wide,no learning (prior XOR volume),1500,525,0.35,0.3258426072863609,0.3747462152150038
+C_wide,BTSP-style one-shot sigma=0.0,200,200,1.0,0.9817246596448638,1.0
+C_wide,BTSP-style one-shot sigma=1.0,200,139,0.695,0.6261321954662298,0.7579805629764088
+A_original,gradual error-driven (orig bounds),50,50,1.0,0.9288782635358024,1.0
+A_original,gradual error-driven (wide bounds),50,45,0.9,0.7818646335657977,0.9667249064109776
+B_moderate,gradual error-driven (orig bounds),50,50,1.0,0.9288782635358024,1.0
+B_moderate,gradual error-driven (wide bounds),50,19,0.38,0.2465010777998622,0.5282508369471448
+C_wide,gradual error-driven (orig bounds),50,50,1.0,0.9288782635358024,1.0
+C_wide,gradual error-driven (wide bounds),50,11,0.22,0.1152658260378485,0.3596118885657894

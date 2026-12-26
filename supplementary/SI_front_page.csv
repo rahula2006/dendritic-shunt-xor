@@ -1,0 +1,11 @@
+SI item,Content,CSV source file,Image file,Cited in main text
+Supplementary Fig. S1 and Table S1,Global sensitivity (Sobol indices),E4_sobol_indices.csv; E4_sobol_ranges.csv,SuppFig_S1.png (fig_E4_sobol.png),Section 3.4
+Supplementary Fig. S2 and Table S2,Robustness to noisy input,E7_noisy_input.csv,SuppFig_S2.png (fig_E7_noisy_input.png),Section 3.7
+Supplementary Fig. S3 and Table S3,Parameter heterogeneity,parameter_heterogeneity_mc.csv,SuppFig_S3.png (fig_parameter_heterogeneity.png),Section 3.3
+"Supplementary Figs. S4, S5 and Table S4",Gate window and steady-state criterion compared with simulation,E3_gate_window_vs_simulation.csv; E3_analytic_vs_simulation.csv,SuppFig_S4.png (fig_E3_gate_window.png); SuppFig_S5.png (fig_E3_analytic_boundaries.png),Section 3.4
+Supplementary Fig. S6 and Table S5,Full equal-conditions comparison of the learning rules,E5_equal_conditions_summary.csv,SuppFig_S6.png (fig_E5_equal_conditions.png),"Table 7 note, Section 3.8"
+Supplementary Table S6,Multi-branch scaling,X1_multibranch.csv,none,"Section 2.3, Fig. 4 caption"
+Supplementary Table S7,Interneuron-driven shunt,E2_interneuron_variant.csv,none,Section 3.13
+Supplementary Tables S8 and S9,Hodgkin–Huxley-type soma (default parameters; random draws),X5_hh_checks.csv; X5_hh_random_search.csv,none,Section 3.13
+Supplementary Table S10,Target-free learning rules,X4_hebbian_summary.csv,none,"Sections 2.5.4, 3.13"
+Supplementary Table S11,Error-gated one-shot rule,X3_error_gated_btsp_summary.csv,none,Section 3.13

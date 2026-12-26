@@ -1,0 +1,22 @@
+*.docx
+*.pdf
+Review*
+Revised_Manuscript*
+Dendritic_XOR*
+Response_to_Reviewers*
+ESM_1*
+Supplementary_Information*
+V 10*
+V 11*
+V 12*
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+.ipynb_checkpoints/
+results/
+results_archive.zip
+
+!src/dendritic_xor_model.py
+
+!src/dendritic_xor_model.py

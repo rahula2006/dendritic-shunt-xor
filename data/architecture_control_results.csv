@@ -1,0 +1,7 @@
+arch,shunt_site,n_samples,frac_XOR,frac_AND,frac_OR,frac_other,example_xor_params
+structural,soma,4000,0.061,0.15,0.404,0.385,"{'g_exc': 3.1540705170133645, 'g_shunt_max': 28.78295411940882, 'g_c': 5.311351921292025, 'v_shunt_th': -10.711661463622121, 'v_shunt_slope': 4.43343639375928}"
+structural,dendrite,4000,0.0,0.237,0.48575,0.27725,None
+lumped,soma,4000,0.0785,0.02625,0.4755,0.41975,"{'g_exc': 2.8915041710114, 'g_shunt_max': 62.967755324384086, 'g_c': 1.9371219426510142, 'v_shunt_th': 27.212774502107706, 'v_shunt_slope': 2.7219153345148026}"
+lumped,dendrite,4000,0.0,0.066,0.72275,0.21125,None
+product,soma,4000,0.6085,0.01725,0.1715,0.20275,"{'g_exc': 2.2913756864508983, 'g_shunt_max': 76.03709570607482, 'g_c': 1.581197095397253, 'v_shunt_th': 40.378450242351946, 'v_shunt_slope': 3.8064830680943693}"
+noshunt,soma,4000,0.0,0.21725,0.78,0.00275,None

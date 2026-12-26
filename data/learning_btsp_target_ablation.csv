@@ -1,0 +1,4 @@
+target,ge,gs,function_after_perfect_one_shot
+XOR target (as submitted),1.287302303337492,35.19999998435378,XOR
+target g_shunt=5 (below XOR region),1.287302303337492,5.0,OR
+target g_exc=0.9 (below firing threshold),0.9,35.19999998435378,AND

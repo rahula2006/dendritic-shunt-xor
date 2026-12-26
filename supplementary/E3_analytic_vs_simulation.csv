@@ -1,0 +1,2 @@
+true_pos,false_pos,false_neg,true_neg,agreement,note
+1039,1860,0,3262,0.6981009576367473,steady-state prediction: single input fires (Vs1_ss>V_th) AND double input silent (Vs2_ss<V_th)

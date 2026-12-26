@@ -1,0 +1,7 @@
+box,rule_a,rule_b,rate_a,rate_b,fisher_p,note
+A_original,gradual error-driven (orig bounds),BTSP-style one-shot sigma=0.0,1.0,1.0,,"degenerate: both 100%, no test defined"
+A_original,gradual error-driven (wide bounds),BTSP-style one-shot sigma=0.0,0.9,1.0,0.00027104407270315016,Fisher exact
+B_moderate,gradual error-driven (orig bounds),BTSP-style one-shot sigma=0.0,1.0,1.0,,"degenerate: both 100%, no test defined"
+B_moderate,gradual error-driven (wide bounds),BTSP-style one-shot sigma=0.0,0.38,1.0,8.02861656437489e-27,Fisher exact
+C_wide,gradual error-driven (orig bounds),BTSP-style one-shot sigma=0.0,1.0,1.0,,"degenerate: both 100%, no test defined"
+C_wide,gradual error-driven (wide bounds),BTSP-style one-shot sigma=0.0,0.22,1.0,5.262569316149434e-36,Fisher exact

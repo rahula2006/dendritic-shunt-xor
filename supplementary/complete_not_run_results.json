@@ -1,0 +1,149 @@
+{
+ "input_strength": [
+  {
+   "multiple": 0.5,
+   "spikes_one": 0,
+   "passive_peak_one_mV": -53.759,
+   "spikes_both": 1,
+   "passive_peak_both_mV": -49.32
+  },
+  {
+   "multiple": 0.6,
+   "spikes_one": 0,
+   "passive_peak_one_mV": -52.534,
+   "spikes_both": 1,
+   "passive_peak_both_mV": -49.591
+  },
+  {
+   "multiple": 0.7,
+   "spikes_one": 0,
+   "passive_peak_one_mV": -51.518,
+   "spikes_both": 1,
+   "passive_peak_both_mV": -49.92
+  },
+  {
+   "multiple": 0.8,
+   "spikes_one": 0,
+   "passive_peak_one_mV": -50.691,
+   "spikes_both": 0,
+   "passive_peak_both_mV": -50.281
+  },
+  {
+   "multiple": 0.9,
+   "spikes_one": 0,
+   "passive_peak_one_mV": -50.045,
+   "spikes_both": 0,
+   "passive_peak_both_mV": -50.658
+  },
+  {
+   "multiple": 1,
+   "spikes_one": 6,
+   "passive_peak_one_mV": -49.574,
+   "spikes_both": 0,
+   "passive_peak_both_mV": -51.039
+  },
+  {
+   "multiple": 2,
+   "spikes_one": 1,
+   "passive_peak_one_mV": -49.538,
+   "spikes_both": 0,
+   "passive_peak_both_mV": -54.207
+  },
+  {
+   "multiple": 3,
+   "spikes_one": 0,
+   "passive_peak_one_mV": -50.608,
+   "spikes_both": 0,
+   "passive_peak_both_mV": -56.234
+  },
+  {
+   "multiple": 4,
+   "spikes_one": 0,
+   "passive_peak_one_mV": -51.705,
+   "spikes_both": 0,
+   "passive_peak_both_mV": -56.665
+  },
+  {
+   "multiple": 5,
+   "spikes_one": 0,
+   "passive_peak_one_mV": -52.685,
+   "spikes_both": 0,
+   "passive_peak_both_mV": -56.387
+  },
+  {
+   "multiple": 6,
+   "spikes_one": 0,
+   "passive_peak_one_mV": -53.526,
+   "spikes_both": 0,
+   "passive_peak_both_mV": -56.191
+  },
+  {
+   "multiple": 8,
+   "spikes_one": 0,
+   "passive_peak_one_mV": -54.865,
+   "spikes_both": 0,
+   "passive_peak_both_mV": -55.934
+  },
+  {
+   "multiple": 10,
+   "spikes_one": 0,
+   "passive_peak_one_mV": -55.871,
+   "spikes_both": 0,
+   "passive_peak_both_mV": -55.772
+  }
+ ],
+ "corrected_architectures_seed5": [
+  {
+   "architecture": "Two-branch, somatic shunt",
+   "XOR_count": 60,
+   "n_draws": 400,
+   "XOR_percent": 15.0,
+   "ci95_low": 11.65,
+   "ci95_high": 18.88
+  },
+  {
+   "architecture": "Two-branch, dendritic shunt",
+   "XOR_count": 0,
+   "n_draws": 400,
+   "XOR_percent": 0.0,
+   "ci95_low": 0.0,
+   "ci95_high": 0.92
+  },
+  {
+   "architecture": "Lumped, somatic shunt",
+   "XOR_count": 36,
+   "n_draws": 400,
+   "XOR_percent": 9.0,
+   "ci95_low": 6.38,
+   "ci95_high": 12.24
+  },
+  {
+   "architecture": "Lumped, dendritic shunt",
+   "XOR_count": 0,
+   "n_draws": 400,
+   "XOR_percent": 0.0,
+   "ci95_low": 0.0,
+   "ci95_high": 0.92
+  },
+  {
+   "architecture": "Explicit product",
+   "XOR_count": 226,
+   "n_draws": 400,
+   "XOR_percent": 56.5,
+   "ci95_low": 51.48,
+   "ci95_high": 61.42
+  },
+  {
+   "architecture": "No shunt",
+   "XOR_count": 0,
+   "n_draws": 400,
+   "XOR_percent": 0.0,
+   "ci95_low": 0.0,
+   "ci95_high": 0.92
+  }
+ ],
+ "default_lumped_seed1_of_4000": {
+  "soma": 314,
+  "dendrite": 0
+ }
+}
